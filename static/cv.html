@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Junior Munene Nyaga - Curriculum Vitae</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 40px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        
+        .cv-header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .cv-header h1 {
+            font-size: 2.5rem;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+        
+        .cv-header .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+        }
+        
+        .cv-header .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .cv-section {
+            margin-bottom: 25px;
+        }
+        
+        .cv-section h2 {
+            font-size: 1.3rem;
+            color: #2563eb;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cv-section p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        
+        .cv-item {
+            margin-bottom: 15px;
+        }
+        
+        .cv-item h3 {
+            font-size: 1.1rem;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+        
+        .cv-item .subtitle {
+            font-style: italic;
+            color: #64748b;
+            margin-bottom: 5px;
+        }
+        
+        .cv-item .date {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 8px;
+        }
+        
+        .cv-item ul {
+            margin-left: 20px;
+            list-style: disc;
+        }
+        
+        .cv-item ul li {
+            margin-bottom: 5px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .skill-item::before {
+            content: "•";
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .certifications-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .cert-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .cert-item::before {
+            content: "✓";
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        .achievement-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .achievement-item::before {
+            content: "★";
+            color: #f59e0b;
+        }
+        
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .skill-tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+        
+        @media print {
+            body {
+                padding: 20px;
+            }
+            
+            .cv-header {
+                border-bottom-color: #000;
+            }
+            
+            .cv-section h2 {
+                color: #000;
+                border-bottom-color: #ccc;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 20px;
+            }
+            
+            .cv-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .skills-grid,
+            .certifications-grid,
+            .achievements-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cv-header .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+        
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .print-btn:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    
+    <header class="cv-header">
+        <h1>Victor Junior Munene Nyaga</h1>
+        <div class="contact-info">
+            <span>📧 victorjuniormunene@gmail.com</span>
+            <span>📱 0112731468</span>
+            <span>📱 0763605050</span>
+            <span>📍 Kenya</span>
+        </div>
+    </header>
+
+    <section class="cv-section">
+        <h2>Professional Summary</h2>
+        <p>Motivated and result oriented ICT professional with hands on experience in networking, cybersecurity, ICT support, graphic design, and web development. Demonstrated ability to troubleshoot systems, support users, and build digital solutions including the Construction Hub website. Strong teamwork, communication, and problem-solving skills.</p>
+    </section>
+
+    <section class="cv-section">
+        <h2>Education</h2>
+        <div class="cv-item">
+            <h3>Bachelor of Science in Information and Communication Technology Management</h3>
+            <p class="subtitle">Second Class Honors (Upper Division)</p>
+            <p class="date">Maseno University, Kenya</p>
+        </div>
+        <div class="cv-item">
+            <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+            <p class="subtitle">Moi High School Mbiruri</p>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>CISCO Certifications</h2>
+        <div class="certifications-grid">
+            <div class="cert-item">Introduction to Cybersecurity</div>
+            <div class="cert-item">Introduction to Data Science</div>
+            <div class="cert-item">Introduction to Internet of Things (IoT)</div>
+            <div class="cert-item">Python Programming 1 & 2</div>
+            <div class="cert-item">JavaScript 1 & 2</div>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>Technical Skills</h2>
+        <div class="skills-list">
+            <span class="skill-tag">Networking & Network Security</span>
+            <span class="skill-tag">Computer Hardware Support</span>
+            <span class="skill-tag">ICT User Support & Troubleshooting</span>
+            <span class="skill-tag">HTML, CSS, JavaScript</span>
+            <span class="skill-tag">Python Programming</span>
+            <span class="skill-tag">UI/UX Basics</span>
+            <span class="skill-tag">Graphic Design</span>
+            <span class="skill-tag">Posters & Logos Branding</span>
+            <span class="skill-tag">Cisco Packet Tracer</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">WordPress</span>
+            <span class="skill-tag">MySQL</span>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>Professional Experience</h2>
+        <div class="cv-item">
+            <h3>ICT Attachment</h3>
+            <p class="subtitle">Limbua Group Limited</p>
+            <p class="date">May – August 2025</p>
+            <ul>
+                <li>Supported ICT systems and daily operations</li>
+                <li>Assisted in network troubleshooting and device configuration</li>
+                <li>Provided software/hardware support for staff</li>
+                <li>Assisted with data entry and system updates</li>
+            </ul>
+        </div>
+        <div class="cv-item">
+            <h3>Graphic Design & Web Development Intern</h3>
+            <p class="subtitle">Be Seen Limited</p>
+            <p class="date">September – December 2025</p>
+            <ul>
+                <li>Worked on branding materials, posters, and digital ads</li>
+                <li>Assisted with website development and UI improvements</li>
+                <li>Collaborated with senior developers on client projects</li>
+                <li>Designed and developed the 'Construction Hub' website</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>Community Engagement</h2>
+        <ul>
+            <li>Participated in digital literacy programs</li>
+            <li>Trained learners in basic computer operations</li>
+        </ul>
+    </section>
+
+    <section class="cv-section">
+        <h2>Achievements</h2>
+        <div class="achievements-grid">
+            <div class="achievement-item">Developed the Construction Hub website</div>
+            <div class="achievement-item">Completed graphic design and web development projects</div>
+            <div class="achievement-item">Gained practical ICT troubleshooting skills</div>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>Soft Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item">Teamwork</div>
+            <div class="skill-item">Problem Solving</div>
+            <div class="skill-item">Time Management</div>
+            <div class="skill-item">Creativity</div>
+            <div class="skill-item">Communication</div>
+        </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>References</h2>
+        <p>Available upon request.</p>
+    </section>
+</body>
+</html>

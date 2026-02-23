@@ -1,0 +1,282 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ name }} - Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="hero-content animate-fadeInLeft">
+            <h1>Hi, I'm <span class="highlight">Victor Junior Munene Nyaga</span></h1>
+            <h2>Frontend Developer | Graphic Designer | Backend Developer</h2>
+            <p>I create beautiful, functional, and user-friendly websites and digital experiences. Let me help you bring your vision to life with creative solutions and technical expertise.</p>
+            <div class="hero-buttons">
+                <a href="{% url 'portfolio' %}" class="btn btn-primary animate-fadeInUp delay-100">View My Work</a>
+                <a href="{% url 'contact' %}" class="btn btn-secondary animate-fadeInUp delay-200">Contact Me</a>
+            </div>
+            <div class="hero-stats animate-fadeInUp delay-300">
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image animate-fadeInRight">
+            <div class="hero-image-wrapper">
+                <div class="image-placeholder animate-float" style="height: 400px; border-radius: var(--radius-xl);">
+                    <img src="{% static 'image/victor.jpg' %}" alt="Victor Junior" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Graphic Design Section -->
+<section class="graphic-design-section">
+    <div class="container">
+        <div class="section-header scroll-element">
+            <h2>Professional Graphic Design</h2>
+            <p>Creating Stunning Visual Experiences for Your Brand</p>
+        </div>
+        <div class="graphic-design-grid">
+            <div class="graphic-design-card scroll-element">
+                <div class="gd-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>Brand Identity</h3>
+                <p>We create memorable logos and brand identities that make your business stand out from the competition.</p>
+            </div>
+            <div class="graphic-design-card scroll-element">
+                <div class="gd-icon">
+                    <i class="fas fa-print"></i>
+                </div>
+                <h3>Print Design</h3>
+                <p>Professional brochures, business cards, flyers, and marketing materials that represent your brand beautifully.</p>
+            </div>
+            <div class="graphic-design-card scroll-element">
+                <div class="gd-icon">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <h3>Digital Advertising</h3>
+                <p>Eye-catching ad designs for social media, Google Ads, and online campaigns that drive results.</p>
+            </div>
+        </div>
+        <div class="graphic-design-message scroll-element">
+            <div class="message-box">
+                <i class="fas fa-quote-left"></i>
+                <p>"I specialize in creating visually compelling designs that help businesses communicate their value effectively. Whether you need a complete brand overhaul or fresh marketing materials, I deliver designs that resonate with your target audience and elevate your brand presence."</p>
+                <span class="message-author">- Victor Junior Munene</span>
+                <span class="message-title">Graphic Designer</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services-preview">
+    <div class="container">
+        <h2 class="scroll-element">What I Do</h2>
+        <div class="services-preview-grid">
+            <div class="service-preview-card scroll-element">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Professional websites built with modern technologies</p>
+            </div>
+            <div class="service-preview-card scroll-element">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Graphic Design</h3>
+                <p>Stunning visuals and branding materials</p>
+            </div>
+            <div class="service-preview-card scroll-element">
+                <i class="fas fa-share-alt"></i>
+                <h3>Social Media</h3>
+                <p>Manage your online presence effectively</p>
+            </div>
+            <div class="service-preview-card scroll-element">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>App Development</h3>
+                <p>Custom mobile and web applications</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Web Development & E-commerce Section -->
+<section class="webdev-ecommerce-section">
+    <div class="container">
+        <div class="section-header scroll-element">
+            <h2>Web Development & E-commerce Solutions</h2>
+            <p>Powerful Websites with M-Pesa Integration</p>
+        </div>
+        
+        <!-- Featured Project: Smart Construction Hub -->
+        <div class="featured-project scroll-element">
+            <div class="project-badge">Featured Project</div>
+            <h3>Smart Construction Hub</h3>
+            <p>A comprehensive web platform for the construction industry, connecting contractors, suppliers, and customers.</p>
+            <div class="project-features">
+                <span><i class="fas fa-check"></i> Real-time Project Management</span>
+                <span><i class="fas fa-check"></i> Material Tracking</span>
+                <span><i class="fas fa-check"></i> Client Communication</span>
+            </div>
+        </div>
+
+        <!-- E-commerce Features -->
+        <div class="ecommerce-features">
+            <div class="ecommerce-card scroll-element">
+                <div class="ec-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>M-Pesa Integration</h3>
+                <p>Seamless mobile money payments for Kenyan customers. Easy, secure, and instant transactions that boost conversion rates.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> STK Push for instant payments</li>
+                    <li><i class="fas fa-check-circle"></i> Payment callbacks</li>
+                    <li><i class="fas fa-check-circle"></i> Transaction history</li>
+                </ul>
+            </div>
+            <div class="ecommerce-card scroll-element">
+                <div class="ec-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h3>Admin Mode</h3>
+                <p>Full control for business owners to manage their online store efficiently.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Product management</li>
+                    <li><i class="fas fa-check-circle"></i> Order tracking</li>
+                    <li><i class="fas fa-check-circle"></i> Customer management</li>
+                    <li><i class="fas fa-check-circle"></i> Sales reports</li>
+                </ul>
+            </div>
+            <div class="ecommerce-card scroll-element">
+                <div class="ec-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <h3>Email & SMS Notifications</h3>
+                <p>Automated notifications keep your customers informed every step of the way.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Order confirmations</li>
+                    <li><i class="fas fa-check-circle"></i> Payment alerts</li>
+                    <li><i class="fas fa-check-circle"></i> Shipping updates</li>
+                    <li><i class="fas fa-check-circle"></i> Promotional messages</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ecommerce-cta scroll-element">
+            <p>Ready to launch your online store? Let's build a solution that works for your business.</p>
+            <a href="{% url 'contact' %}" class="btn btn-primary">Get Started Today</a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-header scroll-element">
+            <h2>What My Clients Say</h2>
+            <p>Don't just take my word for it - hear from some of my satisfied clients</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card scroll-element">
+                <div class="client-info">
+                    <div class="client-image">JM</div>
+                    <div class="client-details">
+                        <h4>James Mwangi</h4>
+                        <span>CEO, Smart Construction Ltd</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Victor delivered an exceptional website for our construction company. His attention to detail and ability to understand our requirements was impressive. The website has significantly improved our online presence and lead generation."</p>
+            </div>
+            <div class="testimonial-card scroll-element">
+                <div class="client-info">
+                    <div class="client-image">SK</div>
+                    <div class="client-details">
+                        <h4>Sarah Kimani</h4>
+                        <span>Founder, Fashion Boutique</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Working with Victor was a pleasure! He created a beautiful e-commerce website for my fashion boutique with M-Pesa integration. Sales have increased by 40% since launch. Highly recommended!"</p>
+            </div>
+            <div class="testimonial-card scroll-element">
+                <div class="client-info">
+                    <div class="client-image">DO</div>
+                    <div class="client-details">
+                        <h4>David Ochieng</h4>
+                        <span>Director, TechStart Kenya</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Victor's graphic design skills are outstanding. He created a complete brand identity for our tech startup, including logo, business cards, and marketing materials. Professional, creative, and timely delivery!"</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process Section -->
+<section class="process-section">
+    <div class="container">
+        <div class="section-header scroll-element">
+            <h2>How I Work</h2>
+            <p>A structured approach to ensure successful project delivery</p>
+        </div>
+        <div class="process-timeline">
+            <div class="process-step scroll-element">
+                <div class="step-number">1</div>
+                <h3>Discovery</h3>
+                <p>We start by understanding your business, goals, and requirements through detailed discussions.</p>
+            </div>
+            <div class="process-step scroll-element">
+                <div class="step-number">2</div>
+                <h3>Planning</h3>
+                <p>I create a detailed project plan with timelines, milestones, and deliverables.</p>
+            </div>
+            <div class="process-step scroll-element">
+                <div class="step-number">3</div>
+                <h3>Development</h3>
+                <p>Your project is built using modern technologies with regular progress updates.</p>
+            </div>
+            <div class="process-step scroll-element">
+                <div class="step-number">4</div>
+                <h3>Launch</h3>
+                <p>After thorough testing, your project goes live with full support and documentation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2 class="animate-fadeInUp">Let's Work Together</h2>
+        <p class="animate-fadeInUp delay-100">Have a project in mind? I'd love to hear about it. Let's discuss how I can help bring your vision to life.</p>
+        <a href="{% url 'contact' %}" class="btn btn-primary animate-fadeInUp delay-200">Get In Touch</a>
+    </div>
+</section>
+{% endblock %}
